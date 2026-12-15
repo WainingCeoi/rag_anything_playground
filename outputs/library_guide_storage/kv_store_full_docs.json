@@ -1,0 +1,21 @@
+{
+  "doc-90fa29746054f731f4791ecb2c80bc65": {
+    "content": "{{LRdoc}}## Library Borrowing Guide\n\n## Borrowing and returning books\nBefore borrowing, check that your account is eligible.\nThe table lists the limit and standard loan period.\n<table id=\"tb-90fa29746054f731f4791ecb2c80bc65-0001\" format=\"json\">[[\"Item\", \"Student rule\"], [\"Maximum books at a time\", \"3 books\"], [\"Standard loan period\", \"14 days\"]]</table>\n\n## Check the due date\nAfter borrowing, My Loans shows the due date for each book.\nIf you borrow several books, check each title separately.\nReturn each book on or before its due date.\n\n## How to Renew\nIf you need more time, request a renewal before the due date.\nOpen My Loans, find the book, and click \"Renew\".\nIf nobody else has reserved it, renew once for 7 extra days.\nIf it is reserved, return it by the original due date.\n<drawing id=\"im-90fa29746054f731f4791ecb2c80bc65-0001\" format=\"png\" caption=\"Figure 1. Renewal steps\" path=\"library-guide.blocks.assets/image_000000_606bed809ca9148199f24b53d595fa1c318108e42347e24febf3b2306dc104d8.png\" src=\"\" />\n\n## Confirm the result\nAfter renewal, My Loans shows the new due date.\nBefore returning the book, check the date again.",
+    "file_path": "library-guide.pdf",
+    "parse_format": "lightrag",
+    "parse_engine": "docling",
+    "process_options": "it",
+    "chunk_options": {
+      "chunk_token_size": 1200,
+      "fixed_token": {
+        "chunk_token_size": 144,
+        "chunk_overlap_token_size": 24
+      }
+    },
+    "create_time": 1797215639,
+    "update_time": 1797215644,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65",
+    "sidecar_location": "file:../outputs/library_guide_storage/__parsed__/library-guide.pdf.parsed/",
+    "content_hash": "6625aec4f459f9161f8c114b98045cda"
+  }
+}

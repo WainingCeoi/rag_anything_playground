@@ -1,15 +1,24 @@
 [project]
-name = "rag-anything-playground"
+name = "lightrag-playground"
 version = "0.1.0"
-description = "Add your description here"
+description = "Learn LightRAG by indexing library policies and answering borrowing questions in JupyterLab."
 readme = "README.md"
 authors = [
     { name = "Waining Ceoi", email = "weiningxu1018@gmail.com" }
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "docling>=2.153.0",
+    "docling-serve>=1.42.0",
+    "httpx2>=2.16",
+    "ipywidgets>=8.1",
     "jupyterlab>=4.6.6",
+    "lightrag-hku>=1.5.8",
+    "numpy>=2",
     "openai>=3.59.0",
-    "raganything>=1.4.4",
+    "python-dotenv",
 ]
+
+[tool.uv]
+# The optional local vision backend requires Metal on Apple silicon.
+# Docling parses the PDF and LightRAG sends the figure to the API.
+exclude-dependencies = ["mlx-vlm"]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="303" viewBox="0 0 900 303" role="img" aria-labelledby="routes-t routes-d">
+  <title id="routes-t">Where does each search begin?</title>
+  <desc id="routes-d">In mix, the whole question searches chunk vectors. Low-level words search nodes and high-level words search edges. Selected graph records link to the supporting passages.</desc>
+  <rect width="900" height="303" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" fill="#132C40" stroke-linecap="round" stroke-linejoin="round">
+    <text x="22" y="31" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">INPUT</text>
+    <text x="314" y="31" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">VECTOR INDEX</text>
+    <text x="539" y="31" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">FIRST MATCH IN THIS LAB</text>
+    <rect x="22" y="50" width="240" height="68" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <text x="36" y="76" font-size="17" fill="#132C40" text-anchor="start" font-weight="600">Question</text>
+    <text x="36" y="101" font-size="16" fill="#465F73" text-anchor="start">“Someone has reserved…”</text>
+    <path d="M270 84H303m-6 -6 6 6 -6 6" fill="none" stroke="#08766F" stroke-width="1.8"/>
+    <rect x="313" y="50" width="165" height="68" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="395" y="91" font-size="18" fill="#08766F" text-anchor="middle" font-weight="600">Chunks</text>
+    <path d="M487 84H523m-6 -6 6 6 -6 6" fill="none" stroke="#08766F" stroke-width="1.8"/>
+    <rect x="533" y="50" width="345" height="68" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="551" y="77" font-size="18" fill="#08766F" text-anchor="start" font-weight="600">S1  ·  Checking your limit</text>
+    <text x="551" y="101" font-size="16" fill="#132C40" text-anchor="start">Keep similar passages</text>
+    <rect x="22" y="135" width="240" height="68" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <text x="36" y="161" font-size="17" fill="#132C40" text-anchor="start" font-weight="600">Low-level keywords</text>
+    <text x="36" y="186" font-size="16" fill="#465F73" text-anchor="start">renewal</text>
+    <path d="M270 169H303m-6 -6 6 6 -6 6" fill="none" stroke="#4F50AE" stroke-width="1.8"/>
+    <rect x="313" y="135" width="165" height="68" rx="8" fill="#EEEDFD" stroke="none"/>
+    <text x="395" y="176" font-size="18" fill="#4F50AE" text-anchor="middle" font-weight="600">Entities</text>
+    <path d="M487 169H523m-6 -6 6 6 -6 6" fill="none" stroke="#4F50AE" stroke-width="1.8"/>
+    <rect x="533" y="135" width="345" height="68" rx="8" fill="#EEEDFD" stroke="none"/>
+    <text x="551" y="162" font-size="18" fill="#4F50AE" text-anchor="start" font-weight="600">Renewal</text>
+    <text x="551" y="186" font-size="16" fill="#132C40" text-anchor="start">Look up its three edges</text>
+    <rect x="22" y="220" width="240" height="68" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <text x="36" y="246" font-size="17" fill="#132C40" text-anchor="start" font-weight="600">High-level keywords</text>
+    <text x="36" y="271" font-size="16" fill="#465F73" text-anchor="start">reservation, renewal</text>
+    <path d="M270 254H303m-6 -6 6 6 -6 6" fill="none" stroke="#4F50AE" stroke-width="1.8"/>
+    <rect x="313" y="220" width="165" height="68" rx="8" fill="#EEEDFD" stroke="none"/>
+    <text x="395" y="261" font-size="18" fill="#4F50AE" text-anchor="middle" font-weight="600">Relationships</text>
+    <path d="M487 254H523m-6 -6 6 6 -6 6" fill="none" stroke="#4F50AE" stroke-width="1.8"/>
+    <rect x="533" y="220" width="345" height="68" rx="8" fill="#EEEDFD" stroke="none"/>
+    <text x="551" y="247" font-size="18" fill="#4F50AE" text-anchor="start" font-weight="600">Renewal ↔ Reservation</text>
+    <text x="551" y="271" font-size="16" fill="#132C40" text-anchor="start">Look up both endpoints</text>
+  </g>
+</svg>

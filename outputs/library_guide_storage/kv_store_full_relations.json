@@ -1,0 +1,178 @@
+{
+  "doc-90fa29746054f731f4791ecb2c80bc65": {
+    "relation_pairs": [
+      [
+        "Account",
+        "Library Borrowing Guide"
+      ],
+      [
+        "Book",
+        "Due Date"
+      ],
+      [
+        "Book",
+        "Find the Book"
+      ],
+      [
+        "Book",
+        "My Loans"
+      ],
+      [
+        "Book",
+        "New Due Date"
+      ],
+      [
+        "Book",
+        "Renew"
+      ],
+      [
+        "Book",
+        "Renewal"
+      ],
+      [
+        "Book",
+        "Reservation"
+      ],
+      [
+        "Book",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Books",
+        "Due Date"
+      ],
+      [
+        "Books",
+        "Library Borrowing Guide"
+      ],
+      [
+        "Books",
+        "Maximum Books at a Time"
+      ],
+      [
+        "Books",
+        "Standard Loan Period"
+      ],
+      [
+        "Check the Due Date",
+        "Due Date"
+      ],
+      [
+        "Check the Due Date",
+        "Renewal Process"
+      ],
+      [
+        "Check the Due Date",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Check the New Due Date",
+        "Due Date"
+      ],
+      [
+        "Check the New Due Date",
+        "Renewal Process"
+      ],
+      [
+        "Check the New Due Date",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Due Date",
+        "My Loans"
+      ],
+      [
+        "Due Date",
+        "Renewal"
+      ],
+      [
+        "Due Date",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Find the Book",
+        "My Loans"
+      ],
+      [
+        "Find the Book",
+        "Renewal Process"
+      ],
+      [
+        "Find the Book",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Library Borrowing Guide",
+        "My Loans"
+      ],
+      [
+        "Library Borrowing Guide",
+        "Renewal"
+      ],
+      [
+        "Library Loan Renewal Steps",
+        "Renewal Process"
+      ],
+      [
+        "Library Loan Renewal Steps",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Maximum Borrowing Limit",
+        "Student Borrowing Rules"
+      ],
+      [
+        "Maximum Borrowing Limit",
+        "tb-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "My Loans",
+        "New Due Date"
+      ],
+      [
+        "My Loans",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "New Due Date",
+        "Renewal"
+      ],
+      [
+        "Renew",
+        "Renewal Process"
+      ],
+      [
+        "Renew",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Renewal",
+        "Reservation"
+      ],
+      [
+        "Renewal",
+        "Seven Extra Days"
+      ],
+      [
+        "Renewal Process",
+        "im-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Standard Loan Period",
+        "Student Borrowing Rules"
+      ],
+      [
+        "Standard Loan Period",
+        "tb-90fa29746054f731f4791ecb2c80bc65-0001"
+      ],
+      [
+        "Student Borrowing Rules",
+        "tb-90fa29746054f731f4791ecb2c80bc65-0001"
+      ]
+    ],
+    "count": 42,
+    "create_time": 1797215657,
+    "update_time": 1797215657,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65"
+  }
+}

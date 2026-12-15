@@ -15,3 +15,20 @@ wheels/
 
 .DS_Store
 .vscode/
+
+# Local runs from the retired notebooks. Lesson 6 uses library_guide_storage.
+outputs/library_rag_storage/
+outputs/library_rag_storage_maintenance/
+
+# LightRAG runtime locks
+/outputs/**/.lightrag_*.lock
+
+# Local parser caches and raw bundles. Keep the parsed blocks and figure.
+.cache/docling/
+.cache/huggingface/
+.cache/modelscope/
+/outputs/**/__parsed__/*.*_raw/
+
+# Lecture 6 stages and archives a copy of the original in data/.
+/outputs/library_guide_storage/*.pdf
+/outputs/library_guide_storage/__parsed__/*.pdf

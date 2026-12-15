@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="327" viewBox="0 0 900 327" role="img" aria-labelledby="prompt-t prompt-d">
+  <title id="prompt-t">How a citation gets its number</title>
+  <desc id="prompt-d">System instructions, selected graph rows, two passages and file references accompany the user question. The answer references file number 2, the renewal policy, through R0.</desc>
+  <rect width="900" height="327" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" fill="#132C40" stroke-linecap="round" stroke-linejoin="round">
+    <text x="22" y="29" font-size="14" fill="#4F50AE" text-anchor="start" font-weight="600">SYSTEM MESSAGE</text>
+    <text x="563" y="29" font-size="14" fill="#A85416" text-anchor="start" font-weight="600">USER MESSAGE</text>
+    <rect x="22" y="44" width="483" height="261" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <rect x="36" y="58" width="455" height="40" rx="8" fill="#EEEDFD" stroke="none"/>
+    <text x="52" y="84" font-size="17" fill="#4F50AE" text-anchor="start" font-weight="600">Instructions</text>
+    <text x="188" y="84" font-size="16" fill="#132C40" text-anchor="start">Use supplied evidence and cite it.</text>
+    <rect x="36" y="106" width="455" height="45" rx="8" fill="#EEEDFD" stroke="none"/>
+    <text x="52" y="134" font-size="17" fill="#4F50AE" text-anchor="start" font-weight="600">Graph</text>
+    <text x="188" y="134" font-size="16" fill="#132C40" text-anchor="start">A prior reservation prevents renewal.</text>
+    <rect x="36" y="159" width="455" height="69" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="52" y="187" font-size="17" fill="#08766F" text-anchor="start" font-weight="600">Chunks</text>
+    <text x="188" y="185" font-size="16" fill="#465F73" text-anchor="start">S1    Checkout policy</text>
+    <text x="188" y="212" font-size="16" fill="#08766F" text-anchor="start" font-weight="600">R0    Return by the original due date</text>
+    <rect x="36" y="236" width="455" height="57" rx="8" fill="#FCEEDC" stroke="none"/>
+    <text x="52" y="269" font-size="17" fill="#A85416" text-anchor="start" font-weight="600">References</text>
+    <text x="188" y="257" font-size="15" fill="#465F73" text-anchor="start" font-family="Menlo,monospace">[1] student-borrowing.md</text>
+    <text x="188" y="280" font-size="15" fill="#A85416" text-anchor="start" font-weight="600" font-family="Menlo,monospace">[2] renewals-and-reservations.md</text>
+    <rect x="561" y="44" width="317" height="79" rx="8" fill="#FCEEDC" stroke="none"/>
+    <text x="580" y="76" font-size="17" fill="#132C40" text-anchor="start">Someone has reserved my book.</text>
+    <text x="580" y="101" font-size="17" fill="#132C40" text-anchor="start">Can I keep it for another week?</text>
+    <path d="M719 129V151m-6 -6 6 6 6 -6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <path d="M514 182H550m-6 -6 6 6 -6 6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <rect x="561" y="159" width="317" height="46" rx="8" fill="#132C40" stroke="none"/>
+    <text x="720" y="189" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="600">Answer model</text>
+    <path d="M719 212V233m-6 -6 6 6 6 -6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <rect x="561" y="241" width="317" height="64" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <text x="577" y="267" font-size="17" fill="#132C40" text-anchor="start">Return the book by its</text>
+    <text x="577" y="290" font-size="17" fill="#132C40" text-anchor="start">original due date.</text>
+    <rect x="787" y="254" width="68" height="38" rx="8" fill="#FCEEDC" stroke="none"/>
+    <text x="821" y="280" font-size="19" fill="#A85416" text-anchor="middle" font-weight="600" font-family="Menlo,monospace">[2]</text>
+  </g>
+</svg>

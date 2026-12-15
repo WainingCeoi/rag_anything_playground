@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="timing-t timing-d">
+  <title id="timing-t">Same events, different order</title>
+  <desc id="timing-d">A has a reservation before the renewal attempt. B has a successful renewal before a new reservation. Decide which due date applies in each case.</desc>
+  <rect width="900" height="200" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" fill="#132C40" stroke-linecap="round" stroke-linejoin="round">
+    <text x="25" y="29" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">CASE</text>
+    <text x="112" y="29" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">FIRST EVENT</text>
+    <text x="415" y="29" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">NEXT EVENT</text>
+    <text x="732" y="29" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">DUE DATE</text>
+    <circle cx="44" cy="77" r="19" fill="#132C40" stroke="none"/>
+    <text x="44" y="83" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="600">A</text>
+    <rect x="91" y="51" width="248" height="52" rx="8" fill="#FCEEDC" stroke="none"/>
+    <text x="215" y="83" font-size="18" fill="#A85416" text-anchor="middle" font-weight="600">Someone reserves it</text>
+    <rect x="394" y="51" width="248" height="52" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="518" y="83" font-size="18" fill="#08766F" text-anchor="middle" font-weight="600">You try to renew</text>
+    <path d="M347 77H385m-6 -6 6 6 -6 6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <path d="M651 77H689m-6 -6 6 6 -6 6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <rect x="700" y="51" width="178" height="52" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <text x="789" y="83" font-size="17" fill="#465F73" text-anchor="middle" font-weight="600">Original or new?</text>
+    <circle cx="44" cy="150" r="19" fill="#132C40" stroke="none"/>
+    <text x="44" y="156" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="600">B</text>
+    <rect x="91" y="124" width="248" height="52" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="215" y="156" font-size="18" fill="#08766F" text-anchor="middle" font-weight="600">You renew successfully</text>
+    <rect x="394" y="124" width="248" height="52" rx="8" fill="#FCEEDC" stroke="none"/>
+    <text x="518" y="156" font-size="18" fill="#A85416" text-anchor="middle" font-weight="600">Someone reserves it</text>
+    <path d="M347 150H385m-6 -6 6 6 -6 6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <path d="M651 150H689m-6 -6 6 6 -6 6" fill="none" stroke="#465F73" stroke-width="1.8"/>
+    <rect x="700" y="124" width="178" height="52" rx="8" fill="#FFFFFF" stroke="#CFDCE5"/>
+    <text x="789" y="156" font-size="17" fill="#465F73" text-anchor="middle" font-weight="600">Original or new?</text>
+  </g>
+</svg>

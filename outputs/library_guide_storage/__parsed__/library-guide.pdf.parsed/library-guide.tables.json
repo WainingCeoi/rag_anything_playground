@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "tables": {
+    "tb-90fa29746054f731f4791ecb2c80bc65-0001": {
+      "id": "tb-90fa29746054f731f4791ecb2c80bc65-0001",
+      "blockid": "1e4b1e6f32cedf5bc77208920fbd25b7",
+      "heading": "Borrowing and returning books",
+      "parent_headings": [],
+      "dimension": [
+        3,
+        2
+      ],
+      "format": "json",
+      "content": "[[\"Item\", \"Student rule\"], [\"Maximum books at a time\", \"3 books\"], [\"Standard loan period\", \"14 days\"]]",
+      "caption": "",
+      "footnotes": [],
+      "table_header": "[[\"Item\", \"Student rule\"]]",
+      "self_ref": "#/tables/0",
+      "surrounding": {
+        "leading": "## Borrowing and returning books\nBefore borrowing, check that your account is eligible.\nThe table lists the limit and standard loan period.\n",
+        "trailing": ""
+      },
+      "llm_analyze_result": {
+        "name": "student_borrowing_rules",
+        "description": "The table summarizes two student borrowing rules. Its columns are “Item” and “Student rule”; the rows specify a maximum of 3 books at a time and a standard loan period of 14 days. The units are books and days, respectively. This presents the borrowing limit and standard loan period referenced in the surrounding text.",
+        "analyze_time": 1797215649,
+        "status": "success",
+        "message": ""
+      },
+      "llm_cache_list": [
+        "default:analysis:54d742bb27ae60a74d4baeadcdfa6dd2"
+      ]
+    }
+  }
+}

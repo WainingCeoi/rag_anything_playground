@@ -1,0 +1,32 @@
+{
+  "doc-90fa29746054f731f4791ecb2c80bc65": {
+    "entity_names": [
+      "Account",
+      "Book",
+      "Books",
+      "Check the Due Date",
+      "Check the New Due Date",
+      "Due Date",
+      "Find the Book",
+      "Library Borrowing Guide",
+      "Library Loan Renewal Steps",
+      "Maximum Books at a Time",
+      "Maximum Borrowing Limit",
+      "My Loans",
+      "New Due Date",
+      "Renew",
+      "Renewal",
+      "Renewal Process",
+      "Reservation",
+      "Seven Extra Days",
+      "Standard Loan Period",
+      "Student Borrowing Rules",
+      "im-90fa29746054f731f4791ecb2c80bc65-0001",
+      "tb-90fa29746054f731f4791ecb2c80bc65-0001"
+    ],
+    "count": 22,
+    "create_time": 1797215657,
+    "update_time": 1797215657,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65"
+  }
+}

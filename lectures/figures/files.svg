@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354"
+     role="img" aria-labelledby="files-title files-desc">
+  <title id="files-title">Two ways the borrowing guide becomes searchable</title>
+  <desc id="files-desc">Docling extracts a table and an image. The table rows appear in chunk 0, and a text model describes them in chunk 4. The drawing tag spans chunks 1 and 2. A vision model reads the PNG and pairs My Loans with Find the book in chunk 3.</desc>
+  <rect width="900" height="354" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#132C40">
+    <g font-size="19" font-weight="600">
+      <text x="22" y="32">What Docling extracts</text>
+      <text x="380" y="32">What LightRAG indexes</text>
+    </g>
+
+    <g fill="#FFF" stroke="#CFDCE5">
+      <rect x="20" y="48" width="298" height="134" rx="10"/>
+      <rect x="20" y="200" width="298" height="134" rx="10"/>
+    </g>
+    <g fill="#465F73" font-weight="600">
+      <text x="34" y="77">Page 1 · Table rows</text>
+      <text x="34" y="229">Page 2 · Figure 1 as a PNG</text>
+    </g>
+    <g>
+      <path d="M32 92H306V128H32Z" fill="#E8F5F2"/>
+      <path d="M32 92H306V166H32Z M199 92V166 M32 128H306" fill="none" stroke="#B8D6D0"/>
+      <g fill="#08766F" font-weight="600">
+        <text x="40" y="116">Item</text>
+        <text x="252" y="116" text-anchor="middle">Student rule</text>
+      </g>
+      <text x="40" y="153">Standard loan period</text>
+      <text x="252" y="153" text-anchor="middle" fill="#A85416" font-weight="600">14 days</text>
+    </g>
+    <g>
+      <rect x="32" y="243" width="274" height="76" rx="6" fill="#E8F5F2"/>
+      <rect x="76" y="250" width="186" height="62" rx="7" fill="#FFF" stroke="#B8D6D0"/>
+      <g stroke="#08766F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M43 281H65 M59 275L65 281L59 287 M273 281H295 M289 275L295 281L289 287"/>
+      </g>
+      <circle cx="101" cy="281" r="14" fill="#08766F"/>
+      <g text-anchor="middle">
+        <text x="101" y="287" fill="#FFF" font-weight="600">2</text>
+        <text x="184" y="276" fill="#08766F" font-weight="600">My Loans</text>
+        <text x="184" y="298" fill="#A85416" font-weight="600">Find the book</text>
+      </g>
+    </g>
+
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#465F73" d="M319 115H342 M319 267H342"/>
+      <path stroke="#08766F" d="M342 115V89Q342 79 352 79H371 M365 73L371 79L365 85
+                               M342 267V241Q342 231 352 231H371 M365 225L371 231L365 237"/>
+      <path stroke="#4F50AE" d="M342 115V141Q342 151 352 151H371 M365 145L371 151L365 157
+                               M342 267V293Q342 303 352 303H371 M365 297L371 303L365 309"/>
+    </g>
+    <g fill="#E8F5F2">
+      <rect x="380" y="48" width="500" height="62" rx="9"/>
+      <rect x="380" y="200" width="500" height="62" rx="9"/>
+    </g>
+    <g fill="#EEEDFD">
+      <rect x="380" y="120" width="500" height="62" rx="9"/>
+      <rect x="380" y="272" width="500" height="62" rx="9"/>
+    </g>
+    <g font-weight="600">
+      <text x="395" y="72" fill="#08766F">Chunk 0 · Parsed table row</text>
+      <text x="395" y="144" fill="#4F50AE">Chunk 4 · Text model describes the rows</text>
+      <text x="395" y="224" fill="#08766F">Chunks 1–2 · Drawing tag and image path</text>
+      <text x="395" y="296" fill="#4F50AE">Chunk 3 · Vision model reads the image</text>
+    </g>
+    <g font-family="'Menlo',monospace">
+      <text x="395" y="97">["Standard loan period", "<tspan fill="#A85416" font-weight="600">14 days</tspan>"]</text>
+      <text x="395" y="249">&lt;drawing … caption="Figure 1. Renewal steps" …</text>
+    </g>
+    <g font-size="17">
+      <text x="395" y="169">“a standard loan period of <tspan fill="#A85416" font-weight="600">14 days</tspan>”</text>
+      <text x="395" y="321">“My Loans” — “<tspan fill="#A85416" font-weight="600">Find the book</tspan>”</text>
+    </g>
+  </g>
+</svg>

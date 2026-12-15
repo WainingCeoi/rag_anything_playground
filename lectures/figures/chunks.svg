@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-labelledby="chunks-t chunks-d">
+  <title id="chunks-t">Overlapping windows in the renewal policy</title>
+  <desc id="chunks-d">The first two windows have length 600, with overlap 50. R0 contains the exception at character 260. R1 records what happens after renewal. The final window has 528 characters.</desc>
+  <rect width="900" height="244" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" fill="#132C40" stroke-linecap="round" stroke-linejoin="round">
+    <text x="24" y="33" font-size="20" fill="#132C40" text-anchor="start" font-weight="600">Renewals and reservations</text>
+    <text x="876" y="31" font-size="16" fill="#465F73" text-anchor="end">1,628 characters  ·  3 chunks</text>
+    <path d="M88 75H870" fill="none" stroke="#465F73" stroke-width="1.2"/>
+    <path d="M88 70v10" fill="none" stroke="#465F73" stroke-width="1.1"/>
+    <text x="88" y="61" font-size="15" fill="#465F73" text-anchor="middle" font-family="Menlo,monospace">0</text>
+    <path d="M352 70v10" fill="none" stroke="#465F73" stroke-width="1.1"/>
+    <text x="352" y="61" font-size="15" fill="#465F73" text-anchor="middle" font-family="Menlo,monospace">550</text>
+    <path d="M616 70v10" fill="none" stroke="#465F73" stroke-width="1.1"/>
+    <text x="616" y="61" font-size="15" fill="#465F73" text-anchor="middle" font-family="Menlo,monospace">1,100</text>
+    <path d="M870 70v10" fill="none" stroke="#465F73" stroke-width="1.1"/>
+    <text x="870" y="61" font-size="15" fill="#465F73" text-anchor="middle" font-family="Menlo,monospace">1,628</text>
+    <text x="24" y="113" font-size="18" fill="#08766F" text-anchor="start" font-weight="600" font-family="Menlo,monospace">R0</text>
+    <rect x="88" y="90" width="288" height="34" rx="5" fill="#E8F5F2" stroke="#ADD6D0"/>
+    <text x="232.0" y="113" font-size="17" fill="#08766F" text-anchor="middle" font-weight="600">Original due date</text>
+    <text x="24" y="160" font-size="18" fill="#08766F" text-anchor="start" font-weight="600" font-family="Menlo,monospace">R1</text>
+    <rect x="352" y="137" width="288" height="34" rx="5" fill="#E8F5F2" stroke="#ADD6D0"/>
+    <text x="496.0" y="160" font-size="17" fill="#08766F" text-anchor="middle" font-weight="600">Later reservation</text>
+    <text x="24" y="207" font-size="18" fill="#08766F" text-anchor="start" font-weight="600" font-family="Menlo,monospace">R2</text>
+    <rect x="616" y="184" width="254" height="34" rx="5" fill="#E8F5F2" stroke="#ADD6D0"/>
+    <text x="743.0" y="207" font-size="17" fill="#08766F" text-anchor="middle" font-weight="600">Collection deadline</text>
+    <rect x="352" y="90" width="24" height="81" rx="4" fill="#FADBAE" stroke="none"/>
+    <text x="364.0" y="136" font-size="14" fill="#A85416" text-anchor="middle" font-weight="600">50</text>
+    <rect x="616" y="137" width="24" height="81" rx="4" fill="#FADBAE" stroke="none"/>
+    <text x="628.0" y="183" font-size="14" fill="#A85416" text-anchor="middle" font-weight="600">50</text>
+    <text x="870" y="111" font-size="16" fill="#A85416" text-anchor="end" font-weight="600">Shared by adjacent windows</text>
+    <rect x="627" y="98" width="15" height="15" rx="3" fill="#FADBAE" stroke="none"/>
+    <text x="88" y="207" font-size="15" fill="#465F73" text-anchor="start">Start positions are zero-based.</text>
+  </g>
+</svg>

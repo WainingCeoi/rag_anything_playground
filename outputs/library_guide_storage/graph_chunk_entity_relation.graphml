@@ -1,0 +1,597 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="truncate" attr.type="string"/>
+<key id="d12" for="edge" attr.name="created_at" attr.type="long"/>
+<key id="d11" for="edge" attr.name="file_path" attr.type="string"/>
+<key id="d10" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d9" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d8" for="edge" attr.name="description" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="truncate" attr.type="string"/>
+<key id="d5" for="node" attr.name="created_at" attr.type="long"/>
+<key id="d4" for="node" attr.name="file_path" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Library Borrowing Guide">
+  <data key="d0">Library Borrowing Guide</data>
+  <data key="d1">content</data>
+  <data key="d2">A guide describing account eligibility, book borrowing and returns, due dates, loan limits, and renewals.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Books">
+  <data key="d0">Books</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Physical items that can be borrowed and returned, with a limit of three at a time and a standard loan period of 14 days.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Account">
+  <data key="d0">Account</data>
+  <data key="d1">data</data>
+  <data key="d2">A borrower account whose eligibility should be checked before borrowing.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="My Loans">
+  <data key="d0">My Loans</data>
+  <data key="d1">artifact</data>
+  <data key="d2">My Loans is a digital interface that displays the new due date after renewal.&lt;SEP&gt;A library interface where a borrower can find a book and select the renewal option.&lt;SEP&gt;A labeled area where the user finds the book to renew.&lt;SEP&gt;A service that displays the due date for each borrowed book.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-chunk-001&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-chunk-002&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Due Date">
+  <data key="d0">Due Date</data>
+  <data key="d1">concept</data>
+  <data key="d2">The deadline by which a book must be returned, including its original due date.&lt;SEP&gt;The date checked before renewal and checked again after renewal.&lt;SEP&gt;The date by which each borrowed book should be returned.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-chunk-001&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Maximum Books at a Time">
+  <data key="d0">Maximum Books at a Time</data>
+  <data key="d1">data</data>
+  <data key="d2">The borrowing limit, set at three books.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Standard Loan Period">
+  <data key="d0">Standard Loan Period</data>
+  <data key="d1">data</data>
+  <data key="d2">The standard duration of a student book loan, which is 14 days.&lt;SEP&gt;The standard duration of a book loan, set at 14 days.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Renewal">
+  <data key="d0">Renewal</data>
+  <data key="d1">method</data>
+  <data key="d2">Renewal is an action that occurs before My Loans displays the new due date.&lt;SEP&gt;A process for extending the borrowing period of a book, requested before the due date.&lt;SEP&gt;A process for getting more time with a borrowed book.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-chunk-001&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-chunk-002</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Book">
+  <data key="d0">Book</data>
+  <data key="d1">artifact</data>
+  <data key="d2">The book is to be returned after the date is checked.&lt;SEP&gt;An item found in My Loans and renewed as part of the renewal process.&lt;SEP&gt;A library item that can be renewed or returned by its due date.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-chunk-002&lt;SEP&gt;doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Reservation">
+  <data key="d0">Reservation</data>
+  <data key="d1">concept</data>
+  <data key="d2">The status of a book reserved by another person, which affects whether the book can be renewed.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Seven Extra Days">
+  <data key="d0">Seven Extra Days</data>
+  <data key="d1">data</data>
+  <data key="d2">The extension period granted for a renewal when no one else has reserved the book.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="New Due Date">
+  <data key="d0">New Due Date</data>
+  <data key="d1">data</data>
+  <data key="d2">The new due date is displayed in My Loans after renewal and should be checked again before the book is returned.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-chunk-002</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Library Loan Renewal Steps">
+  <data key="d0">Library Loan Renewal Steps</data>
+  <data key="d1">artifact</data>
+  <data key="d2">A flowchart that visually summarizes the library loan renewal process.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Renewal Process">
+  <data key="d0">Renewal Process</data>
+  <data key="d1">method</data>
+  <data key="d2">A three-step process that checks a due date, finds a book in My Loans, renews it, and checks the new due date.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Check the Due Date">
+  <data key="d0">Check the Due Date</data>
+  <data key="d1">method</data>
+  <data key="d2">The first step in the flowchart, performed before the due date.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Find the Book">
+  <data key="d0">Find the Book</data>
+  <data key="d1">method</data>
+  <data key="d2">The second step in the flowchart, performed in My Loans.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Renew">
+  <data key="d0">Renew</data>
+  <data key="d1">method</data>
+  <data key="d2">The third step in the flowchart for renewing the book.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Check the New Due Date">
+  <data key="d0">Check the New Due Date</data>
+  <data key="d1">method</data>
+  <data key="d2">The final action shown after renewal.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d0">im-90fa29746054f731f4791ecb2c80bc65-0001</data>
+  <data key="d1">drawing</data>
+  <data key="d2">[Image Name]library_loan_renewal_steps
+[Image Type]Flowchart
+
+A three-step left-to-right flowchart titled by the caption “Figure 1. Renewal steps.” Numbered boxes connected by arrows show: “Before the due date” — “Check the due date”; “My Loans” — “Find the book”; and “Renew” — “Check the new due date.” The diagram visually summarizes the renewal process described in the surrounding text.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Student Borrowing Rules">
+  <data key="d0">Student Borrowing Rules</data>
+  <data key="d1">data</data>
+  <data key="d2">A table summarizing two student borrowing rules: a maximum of three books at a time and a standard loan period of 14 days.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="Maximum Borrowing Limit">
+  <data key="d0">Maximum Borrowing Limit</data>
+  <data key="d1">data</data>
+  <data key="d2">The maximum number of books a student may borrow at a time, which is three books.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<node id="tb-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d0">tb-90fa29746054f731f4791ecb2c80bc65-0001</data>
+  <data key="d1">table</data>
+  <data key="d2">[Table Name]student_borrowing_rules
+
+The table summarizes two student borrowing rules. Its columns are “Item” and “Student rule”; the rows specify a maximum of 3 books at a time and a standard loan period of 14 days. The units are books and days, respectively. This presents the borrowing limit and standard loan period referenced in the surrounding text.</data>
+  <data key="d3">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d4">library-guide.pdf</data>
+  <data key="d5">1797215657</data>
+  <data key="d6"></data>
+</node>
+<edge source="Library Borrowing Guide" target="Books">
+  <data key="d7">1.0</data>
+  <data key="d8">The guide provides rules for borrowing and returning books.</data>
+  <data key="d9">borrowing rules,covers</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Library Borrowing Guide" target="Account">
+  <data key="d7">1.0</data>
+  <data key="d8">The guide instructs borrowers to check account eligibility before borrowing.</data>
+  <data key="d9">eligibility check</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Library Borrowing Guide" target="My Loans">
+  <data key="d7">1.0</data>
+  <data key="d8">The guide directs borrowers to My Loans to view book due dates.</data>
+  <data key="d9">references</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Library Borrowing Guide" target="Renewal">
+  <data key="d7">1.0</data>
+  <data key="d8">The guide includes a section about renewing a loan to get more time.</data>
+  <data key="d9">covers</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Books" target="Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">Each borrowed book has a due date by which it should be returned.</data>
+  <data key="d9">return deadline</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Books" target="Maximum Books at a Time">
+  <data key="d7">1.0</data>
+  <data key="d8">The maximum number of books that can be borrowed at once is three.</data>
+  <data key="d9">borrowing limit</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Books" target="Standard Loan Period">
+  <data key="d7">1.0</data>
+  <data key="d8">The standard loan period for books is 14 days.</data>
+  <data key="d9">loan duration</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="My Loans" target="Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">My Loans shows the due date for each borrowed book.</data>
+  <data key="d9">displays</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="My Loans" target="Book">
+  <data key="d7">1.0</data>
+  <data key="d8">A borrower uses My Loans to find the book for renewal.</data>
+  <data key="d9">locate</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="My Loans" target="New Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">My Loans displays the new due date after renewal.</data>
+  <data key="d9">displays</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-002</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="My Loans" target="Find the Book">
+  <data key="d7">1.0</data>
+  <data key="d8">The flowchart directs the user to find the book in My Loans.</data>
+  <data key="d9">performed in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="My Loans" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">My Loans is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Due Date" target="Book">
+  <data key="d7">1.0</data>
+  <data key="d8">A book must be returned on or before its due date.</data>
+  <data key="d9">return deadline</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Due Date" target="Renewal">
+  <data key="d7">1.0</data>
+  <data key="d8">A renewal must be requested before the due date.</data>
+  <data key="d9">request timing</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Due Date" target="Check the Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">The first step checks the due date.</data>
+  <data key="d9">checks</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Due Date" target="Check the New Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">The final action checks the new due date.</data>
+  <data key="d9">checks updated value</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Due Date" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Due Date is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Standard Loan Period" target="Student Borrowing Rules">
+  <data key="d7">1.0</data>
+  <data key="d8">The table specifies a standard loan period of 14 days.</data>
+  <data key="d9">specifies</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Standard Loan Period" target="tb-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Standard Loan Period is associated with table student_borrowing_rules in section Borrowing and returning books of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal" target="Reservation">
+  <data key="d7">1.0</data>
+  <data key="d8">A reservation by another person prevents renewal.</data>
+  <data key="d9">eligibility condition</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal" target="Seven Extra Days">
+  <data key="d7">1.0</data>
+  <data key="d8">An eligible renewal extends the borrowing period by seven extra days.</data>
+  <data key="d9">extension duration</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal" target="Book">
+  <data key="d7">1.0</data>
+  <data key="d8">A book can be renewed once when it has not been reserved by someone else.</data>
+  <data key="d9">renewal action</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal" target="New Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">The new due date appears in My Loans after renewal.</data>
+  <data key="d9">precedes display</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-002</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Book" target="Reservation">
+  <data key="d7">1.0</data>
+  <data key="d8">If a book is reserved, it must be returned by its original due date.</data>
+  <data key="d9">reserved status</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-001</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Book" target="New Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">The date is checked again before the book is returned.</data>
+  <data key="d9">check before return</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-chunk-002</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Book" target="Find the Book">
+  <data key="d7">1.0</data>
+  <data key="d8">The step finds the book to be renewed.</data>
+  <data key="d9">finds</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Book" target="Renew">
+  <data key="d7">1.0</data>
+  <data key="d8">The renewal step applies to the book.</data>
+  <data key="d9">renews</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Book" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Book is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Library Loan Renewal Steps" target="Renewal Process">
+  <data key="d7">1.0</data>
+  <data key="d8">The flowchart visually summarizes the renewal process.</data>
+  <data key="d9">summarizes</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Library Loan Renewal Steps" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Library Loan Renewal Steps is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal Process" target="Check the Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">Checking the due date is the first step of the renewal process.</data>
+  <data key="d9">first step,includes</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal Process" target="Find the Book">
+  <data key="d7">1.0</data>
+  <data key="d8">Finding the book is the second step of the renewal process.</data>
+  <data key="d9">includes,second step</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal Process" target="Renew">
+  <data key="d7">1.0</data>
+  <data key="d8">Renewing is the third step of the renewal process.</data>
+  <data key="d9">includes,third step</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal Process" target="Check the New Due Date">
+  <data key="d7">1.0</data>
+  <data key="d8">Checking the new due date follows renewal in the process.</data>
+  <data key="d9">final action,includes</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renewal Process" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Renewal Process is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Check the Due Date" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Check the Due Date is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Find the Book" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Find the Book is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Renew" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Renew is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Check the New Due Date" target="im-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Check the New Due Date is associated with drawing library_loan_renewal_steps in section How to Renew of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Student Borrowing Rules" target="Maximum Borrowing Limit">
+  <data key="d7">1.0</data>
+  <data key="d8">The table specifies a maximum borrowing limit of three books at a time.</data>
+  <data key="d9">specifies</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Student Borrowing Rules" target="tb-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Student Borrowing Rules is associated with table student_borrowing_rules in section Borrowing and returning books of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Maximum Borrowing Limit" target="tb-90fa29746054f731f4791ecb2c80bc65-0001">
+  <data key="d7">1.0</data>
+  <data key="d8">Maximum Borrowing Limit is associated with table student_borrowing_rules in section Borrowing and returning books of document "library-guide.pdf"</data>
+  <data key="d9">associated with,contained in</data>
+  <data key="d10">doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000</data>
+  <data key="d11">library-guide.pdf</data>
+  <data key="d12">1797215657</data>
+  <data key="d13"></data>
+</edge>
+</graph></graphml>

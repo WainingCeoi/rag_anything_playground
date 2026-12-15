@@ -1,0 +1,151 @@
+{
+  "doc-90fa29746054f731f4791ecb2c80bc65-chunk-000": {
+    "tokens": 144,
+    "content": "## Library Borrowing Guide\n\n## Borrowing and returning books\nBefore borrowing, check that your account is eligible.\nThe table lists the limit and standard loan period.\n<table id=\"tb-90fa29746054f731f4791ecb2c80bc65-0001\" format=\"json\">[[\"Item\", \"Student rule\"], [\"Maximum books at a time\", \"3 books\"], [\"Standard loan period\", \"14 days\"]]</table>\n\n## Check the due date\nAfter borrowing, My Loans shows the due date for each book.\nIf you borrow several books, check each title separately.\nReturn each book on or before its due date.\n\n## How to Renew\nIf you need more time",
+    "chunk_order_index": 0,
+    "sidecar": {
+      "type": "block",
+      "id": "603ba71135b0664b677eea94aa2a7a1b",
+      "refs": [
+        {
+          "type": "block",
+          "id": "603ba71135b0664b677eea94aa2a7a1b"
+        },
+        {
+          "type": "block",
+          "id": "1e4b1e6f32cedf5bc77208920fbd25b7"
+        },
+        {
+          "type": "block",
+          "id": "5c38287cd6ab31fb6411e9e133496289"
+        },
+        {
+          "type": "block",
+          "id": "4a309681b0dc4cf472805c17355e3dbb"
+        }
+      ]
+    },
+    "full_doc_id": "doc-90fa29746054f731f4791ecb2c80bc65",
+    "file_path": "library-guide.pdf",
+    "llm_cache_list": [
+      "default:extract:b26463238599e2fa37a98cf9ea1d1130"
+    ],
+    "create_time": 1797215649,
+    "update_time": 1797215657,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65-chunk-000"
+  },
+  "doc-90fa29746054f731f4791ecb2c80bc65-chunk-001": {
+    "tokens": 144,
+    "content": "each title separately.\nReturn each book on or before its due date.\n\n## How to Renew\nIf you need more time, request a renewal before the due date.\nOpen My Loans, find the book, and click \"Renew\".\nIf nobody else has reserved it, renew once for 7 extra days.\nIf it is reserved, return it by the original due date.\n<drawing id=\"im-90fa29746054f731f4791ecb2c80bc65-0001\" format=\"png\" caption=\"Figure 1. Renewal steps\" path=\"library-guide.blocks.assets/image_000000_606bed809ca9148199f24b53d595fa1c318108e",
+    "chunk_order_index": 1,
+    "sidecar": {
+      "type": "block",
+      "id": "5c38287cd6ab31fb6411e9e133496289",
+      "refs": [
+        {
+          "type": "block",
+          "id": "5c38287cd6ab31fb6411e9e133496289"
+        },
+        {
+          "type": "block",
+          "id": "4a309681b0dc4cf472805c17355e3dbb"
+        }
+      ]
+    },
+    "full_doc_id": "doc-90fa29746054f731f4791ecb2c80bc65",
+    "file_path": "library-guide.pdf",
+    "llm_cache_list": [
+      "default:extract:16b57e11cc26cf66c866128c954f68e5"
+    ],
+    "create_time": 1797215649,
+    "update_time": 1797215656,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65-chunk-001"
+  },
+  "doc-90fa29746054f731f4791ecb2c80bc65-chunk-002": {
+    "tokens": 69,
+    "content": "/image_000000_606bed809ca9148199f24b53d595fa1c318108e42347e24febf3b2306dc104d8.png\" src=\"\" />\n\n## Confirm the result\nAfter renewal, My Loans shows the new due date.\nBefore returning the book, check the date again.",
+    "chunk_order_index": 2,
+    "sidecar": {
+      "type": "block",
+      "id": "4a309681b0dc4cf472805c17355e3dbb",
+      "refs": [
+        {
+          "type": "block",
+          "id": "4a309681b0dc4cf472805c17355e3dbb"
+        },
+        {
+          "type": "block",
+          "id": "d5957086f58a51be99974458404fc839"
+        }
+      ]
+    },
+    "full_doc_id": "doc-90fa29746054f731f4791ecb2c80bc65",
+    "file_path": "library-guide.pdf",
+    "llm_cache_list": [
+      "default:extract:ab5d34e3100471dc01dadaf7249aefc5"
+    ],
+    "create_time": 1797215649,
+    "update_time": 1797215653,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65-chunk-002"
+  },
+  "doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000": {
+    "chunk_id": "doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000",
+    "chunk_order_index": 3,
+    "content": "[Image Name]library_loan_renewal_steps\n[Image Type]Flowchart\n\nA three-step left-to-right flowchart titled by the caption “Figure 1. Renewal steps.” Numbered boxes connected by arrows show: “Before the due date” — “Check the due date”; “My Loans” — “Find the book”; and “Renew” — “Check the new due date.” The diagram visually summarizes the renewal process described in the surrounding text.",
+    "tokens": 95,
+    "sidecar": {
+      "type": "drawing",
+      "id": "im-90fa29746054f731f4791ecb2c80bc65-0001",
+      "refs": [
+        {
+          "type": "drawing",
+          "id": "im-90fa29746054f731f4791ecb2c80bc65-0001"
+        }
+      ]
+    },
+    "llm_cache_list": [
+      "default:analysis:1e878f80405022b997fcf8821ef7055e",
+      "default:extract:c97d5d1cc56c8be9791a18debaf23967"
+    ],
+    "heading": {
+      "level": 0,
+      "heading": "How to Renew",
+      "parent_headings": []
+    },
+    "full_doc_id": "doc-90fa29746054f731f4791ecb2c80bc65",
+    "file_path": "library-guide.pdf",
+    "create_time": 1797215649,
+    "update_time": 1797215656,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000"
+  },
+  "doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000": {
+    "chunk_id": "doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000",
+    "chunk_order_index": 4,
+    "content": "[Table Name]student_borrowing_rules\n\nThe table summarizes two student borrowing rules. Its columns are “Item” and “Student rule”; the rows specify a maximum of 3 books at a time and a standard loan period of 14 days. The units are books and days, respectively. This presents the borrowing limit and standard loan period referenced in the surrounding text.",
+    "tokens": 75,
+    "sidecar": {
+      "type": "table",
+      "id": "tb-90fa29746054f731f4791ecb2c80bc65-0001",
+      "refs": [
+        {
+          "type": "table",
+          "id": "tb-90fa29746054f731f4791ecb2c80bc65-0001"
+        }
+      ]
+    },
+    "llm_cache_list": [
+      "default:analysis:54d742bb27ae60a74d4baeadcdfa6dd2",
+      "default:extract:e3b4dbd08270636bbf721898b2aea232"
+    ],
+    "heading": {
+      "level": 0,
+      "heading": "Borrowing and returning books",
+      "parent_headings": []
+    },
+    "full_doc_id": "doc-90fa29746054f731f4791ecb2c80bc65",
+    "file_path": "library-guide.pdf",
+    "create_time": 1797215649,
+    "update_time": 1797215657,
+    "_id": "doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000"
+  }
+}

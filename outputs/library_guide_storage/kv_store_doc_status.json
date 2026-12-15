@@ -1,0 +1,36 @@
+{
+  "doc-90fa29746054f731f4791ecb2c80bc65": {
+    "status": "processed",
+    "content_summary": "## Library Borrowing Guide\n\n## Borrowing and returning books\nBefore borrowing, check that your account is eligible.\nThe table lists the limit and standard loan period.\n<table id=\"tb-90fa29746054f731f4791ecb2c80bc65-0001\" format=\"json\">[[\"Item\", \"Stud...",
+    "content_length": 1124,
+    "created_at": "2026-12-14T02:33:59.022644+00:00",
+    "updated_at": "2026-12-14T02:34:19.291133+00:00",
+    "file_path": "library-guide.pdf",
+    "track_id": "enqueue_20261214_103359_c500026c",
+    "content_hash": "6625aec4f459f9161f8c114b98045cda",
+    "metadata": {
+      "process_options": "it",
+      "source_file": "library-guide.pdf",
+      "parse_start_time": 1797215639,
+      "parse_end_time": 1797215644,
+      "parse_format": "lightrag",
+      "parse_engine": "docling",
+      "analyzing_start_time": 1797215644,
+      "analyzing_end_time": 1797215649,
+      "kg_write_state": "graph_mutation_started",
+      "process_start_time": 1797215649,
+      "process_end_time": 1797215659,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=144, split_only=False, overlap=24",
+      "mm_chunks": 2
+    },
+    "chunks_count": 5,
+    "chunks_list": [
+      "doc-90fa29746054f731f4791ecb2c80bc65-chunk-000",
+      "doc-90fa29746054f731f4791ecb2c80bc65-chunk-001",
+      "doc-90fa29746054f731f4791ecb2c80bc65-chunk-002",
+      "doc-90fa29746054f731f4791ecb2c80bc65-mm-drawing-000",
+      "doc-90fa29746054f731f4791ecb2c80bc65-mm-table-000"
+    ]
+  }
+}

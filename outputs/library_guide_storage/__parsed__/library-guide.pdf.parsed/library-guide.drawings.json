@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "drawings": {
+    "im-90fa29746054f731f4791ecb2c80bc65-0001": {
+      "id": "im-90fa29746054f731f4791ecb2c80bc65-0001",
+      "blockid": "4a309681b0dc4cf472805c17355e3dbb",
+      "heading": "How to Renew",
+      "parent_headings": [],
+      "format": "png",
+      "path": "library-guide.blocks.assets/image_000000_606bed809ca9148199f24b53d595fa1c318108e42347e24febf3b2306dc104d8.png",
+      "src": "",
+      "caption": "Figure 1. Renewal steps",
+      "footnotes": [],
+      "self_ref": "#/pictures/0",
+      "extras": {
+        "intrinsic_size": [
+          961.0,
+          260.0
+        ],
+        "dpi": 144,
+        "mimetype": "image/png",
+        "parent": {
+          "$ref": "#/body"
+        }
+      },
+      "surrounding": {
+        "leading": "## How to Renew\nIf you need more time, request a renewal before the due date.\nOpen My Loans, find the book, and click \"Renew\".\nIf nobody else has reserved it, renew once for 7 extra days.\nIf it is reserved, return it by the original due date.\n",
+        "trailing": ""
+      },
+      "llm_analyze_result": {
+        "name": "library_loan_renewal_steps",
+        "type": "Flowchart",
+        "description": "A three-step left-to-right flowchart titled by the caption “Figure 1. Renewal steps.” Numbered boxes connected by arrows show: “Before the due date” — “Check the due date”; “My Loans” — “Find the book”; and “Renew” — “Check the new due date.” The diagram visually summarizes the renewal process described in the surrounding text.",
+        "analyze_time": 1797215647,
+        "status": "success",
+        "message": ""
+      },
+      "llm_cache_list": [
+        "default:analysis:1e878f80405022b997fcf8821ef7055e"
+      ]
+    }
+  }
+}

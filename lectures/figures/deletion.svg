@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="308" viewBox="0 0 900 308"
+     role="img" aria-labelledby="deletion-title deletion-desc">
+  <title id="deletion-title">The graph changes while the cached answer still cites the deleted file</title>
+  <desc id="deletion-desc">Before deletion, Reservation has sources R0, R1, R2 and S1. Renewal and its edge to Reservation rely on R0 and R1. Deleting the renewal policy removes Renewal and this edge, but S1 still supports Reservation. Only reference 1 remains. The cached reply still cites reference 2. Changing the instructions produces a cache miss, and the reader finds no passage stating the rule.</desc>
+  <rect width="900" height="308" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#132C40">
+    <g font-size="19" font-weight="600">
+      <text x="22" y="32">Before deleting R</text>
+      <text x="470" y="32">After deleting R · Same request</text>
+    </g>
+    <path d="M403 26H451 M445 20L451 26L445 32" stroke="#465F73" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g fill="#FFF" stroke="#CFDCE5">
+      <rect x="20" y="48" width="412" height="185" rx="10"/>
+      <rect x="468" y="48" width="412" height="185" rx="10"/>
+    </g>
+    <g fill="#E8F5F2" stroke="#B8D6D0">
+      <rect x="36" y="63" width="166" height="62" rx="9"/>
+      <rect x="303" y="63" width="113" height="62" rx="9"/>
+      <rect x="484" y="63" width="166" height="62" rx="9"/>
+    </g>
+    <path d="M203 99H302" stroke="#08766F" stroke-width="2"/>
+    <g text-anchor="middle">
+      <g fill="#08766F" font-size="17" font-weight="600">
+        <text x="119" y="88">Reservation</text>
+        <text x="359" y="88">Renewal</text>
+        <text x="567" y="88">Reservation</text>
+      </g>
+      <g font-family="'Menlo',monospace">
+        <text x="119" y="113">R0 R1 R2 S1</text>
+        <text x="252" y="89">R0 R1</text>
+        <text x="359" y="113">R0 R1</text>
+        <text x="567" y="113">S1</text>
+      </g>
+    </g>
+    <g fill="#465F73">
+      <text x="668" y="88">Renewal and its edge</text>
+      <text x="668" y="111">lost both sources.</text>
+      <text x="36" y="154">Retrieved files</text>
+      <text x="484" y="154">Retrieved files</text>
+    </g>
+    <g font-family="'Menlo',monospace" fill="#08766F" font-weight="600">
+      <text x="167" y="154">[1] S</text>
+      <text x="246" y="154">[2] R</text>
+      <text x="615" y="154">[1] S</text>
+    </g>
+    <path d="M20 168H432V223Q432 233 422 233H30Q20 233 20 223Z" fill="#EEEDFD"/>
+    <path d="M468 168H880V223Q880 233 870 233H478Q468 233 468 223Z" fill="#FFF0E1"/>
+    <g font-weight="600">
+      <text x="36" y="192" fill="#4F50AE">First answer</text>
+      <text x="484" y="192" fill="#A85416">Cache hit · No source for [2] in this result</text>
+    </g>
+    <text x="36" y="217">“… return the book by its original due date. [2]”</text>
+    <text x="484" y="217">“… return the book by its original due date. [2]”</text>
+
+    <rect x="20" y="250" width="860" height="40" rx="9" fill="#EEEDFD"/>
+    <g font-size="17" font-weight="600" fill="#4F50AE">
+      <text x="36" y="276">Change the instructions</text>
+      <text x="324" y="276">Cache miss</text>
+    </g>
+    <path d="M251 270H295 M289 264L295 270L289 276 M444 270H488 M482 264L488 270L482 276"
+          stroke="#4F50AE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="518" y="276" font-size="17">“I found no passage stating this rule.”</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="267" viewBox="0 0 900 267" role="img" aria-labelledby="links-t links-d">
+  <title id="links-t">Why the pool expands</title>
+  <desc id="links-d">The Renewal node has links to R0 and R1. The Reservation node adds S1 and R2. S1 has the best question similarity of those four passages.</desc>
+  <rect width="900" height="267" rx="16" fill="#F7F9FC"/>
+  <g font-family="'Helvetica Neue',Arial,sans-serif" fill="#132C40" stroke-linecap="round" stroke-linejoin="round">
+    <text x="27" y="34" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">ENTITY</text>
+    <text x="393" y="34" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">SUPPORTING CHUNKS</text>
+    <text x="655" y="34" font-size="14" fill="#465F73" text-anchor="start" font-weight="600">QUESTION SIMILARITY</text>
+    <rect x="25" y="78" width="173" height="42" rx="21" fill="#EEEDFD" stroke="none"/>
+    <text x="111.5" y="105" font-size="17" fill="#4F50AE" text-anchor="middle" font-weight="600">Renewal</text>
+    <rect x="25" y="184" width="173" height="42" rx="21" fill="#EEEDFD" stroke="none"/>
+    <text x="111.5" y="211" font-size="17" fill="#4F50AE" text-anchor="middle" font-weight="600">Reservation</text>
+    <path d="M111 121V183" fill="none" stroke="#4F50AE" stroke-width="2"/>
+    <text x="120" y="159" font-size="16" fill="#4F50AE" text-anchor="start">edge</text>
+    <path d="M199 99C284 99 318 122 385 122" fill="none" stroke="#08766F" stroke-width="2.2"/>
+    <path d="M199 99C284 99 318 176 385 176" fill="none" stroke="#08766F" stroke-width="2.2"/>
+    <path d="M199 205C300 205 310 68 385 68" fill="none" stroke="#4F50AE" stroke-width="1.7" stroke-dasharray="6 5"/>
+    <path d="M199 205C300 205 310 122 385 122" fill="none" stroke="#4F50AE" stroke-width="1.7" stroke-dasharray="6 5"/>
+    <path d="M199 205C300 205 310 176 385 176" fill="none" stroke="#4F50AE" stroke-width="1.7" stroke-dasharray="6 5"/>
+    <path d="M199 205C300 205 310 230 385 230" fill="none" stroke="#4F50AE" stroke-width="1.7" stroke-dasharray="6 5"/>
+    <rect x="392" y="50" width="232" height="36" rx="8" fill="#FCEEDC" stroke="none"/>
+    <text x="408" y="74" font-size="17" fill="#A85416" text-anchor="start" font-weight="600" font-family="Menlo,monospace">S1</text>
+    <text x="453" y="74" font-size="17" fill="#132C40" text-anchor="start">Checkout</text>
+    <rect x="655" y="62" width="143" height="12" rx="3" fill="#E6EDF3" stroke="none"/>
+    <rect x="655" y="62" width="133" height="12" rx="3" fill="#A85416" stroke="none"/>
+    <text x="817" y="74" font-size="16" fill="#132C40" text-anchor="start" font-family="Menlo,monospace">0.560</text>
+    <rect x="392" y="104" width="232" height="36" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="408" y="128" font-size="17" fill="#08766F" text-anchor="start" font-weight="600" font-family="Menlo,monospace">R0</text>
+    <text x="453" y="128" font-size="17" fill="#132C40" text-anchor="start">Original due date</text>
+    <rect x="655" y="116" width="143" height="12" rx="3" fill="#E6EDF3" stroke="none"/>
+    <rect x="655" y="116" width="107" height="12" rx="3" fill="#08766F" stroke="none"/>
+    <text x="817" y="128" font-size="16" fill="#132C40" text-anchor="start" font-family="Menlo,monospace">0.450</text>
+    <rect x="392" y="158" width="232" height="36" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="408" y="182" font-size="17" fill="#08766F" text-anchor="start" font-weight="600" font-family="Menlo,monospace">R1</text>
+    <text x="453" y="182" font-size="17" fill="#132C40" text-anchor="start">Later reservation</text>
+    <rect x="655" y="170" width="143" height="12" rx="3" fill="#E6EDF3" stroke="none"/>
+    <rect x="655" y="170" width="93" height="12" rx="3" fill="#08766F" stroke="none"/>
+    <text x="817" y="182" font-size="16" fill="#132C40" text-anchor="start" font-family="Menlo,monospace">0.392</text>
+    <rect x="392" y="212" width="232" height="36" rx="8" fill="#E8F5F2" stroke="none"/>
+    <text x="408" y="236" font-size="17" fill="#08766F" text-anchor="start" font-weight="600" font-family="Menlo,monospace">R2</text>
+    <text x="453" y="236" font-size="17" fill="#132C40" text-anchor="start">Collection</text>
+    <rect x="655" y="224" width="143" height="12" rx="3" fill="#E6EDF3" stroke="none"/>
+    <rect x="655" y="224" width="97" height="12" rx="3" fill="#08766F" stroke="none"/>
+    <text x="817" y="236" font-size="16" fill="#132C40" text-anchor="start" font-family="Menlo,monospace">0.408</text>
+  </g>
+</svg>
